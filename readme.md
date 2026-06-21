@@ -46,7 +46,7 @@ Data engineers and ML practitioners who want to extend their pipelines beyond st
 
 **Gilberto Hernandez**,
 
-Lead Developer Advocate at [Snowflake](https://www.snowflake.com/) ·
+Lead Developer Advocate at [Snowflake](https://www.snowflake.com/) &nbsp;&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gilberto-hernandez/)
 
 
